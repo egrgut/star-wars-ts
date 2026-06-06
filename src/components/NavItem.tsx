@@ -1,4 +1,6 @@
 import Button from "./ui/Button.tsx";
+import {Link} from "react-router";
+
 
 interface NavItemProps {
     itemTitle: string;
@@ -7,9 +9,10 @@ interface NavItemProps {
 const NavItem = ({itemTitle}: NavItemProps) => {
 
     return (
-        <a href={`/${itemTitle.toLowerCase()}`}>
+
+        <Link to={`/${itemTitle.toLowerCase()}`}>
             <Button>{itemTitle}</Button>
-        </a>
+        </Link>
     )
 }
 
